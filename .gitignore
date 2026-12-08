@@ -1,0 +1,19 @@
+# Chave da conta de serviço do Google: NUNCA enviar ao Git.
+# O projeto não usa nenhum outro .json, então todos ficam de fora por segurança
+# (inclui cópias como "credenciais (1).json" e o arquivo original baixado do Google Cloud).
+*.json
+
+# Executável e arquivos temporários do PyInstaller
+*.exe
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Logs
+*.log
